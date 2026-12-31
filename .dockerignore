@@ -9,6 +9,7 @@ server/**
 !server/notice.json
 !server/manage_packages.py
 !server/update_packages.py
+!server/update_server.py
 !server/config/
 server/config/**
 !server/config/config.json.example
